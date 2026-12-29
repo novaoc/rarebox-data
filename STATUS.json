@@ -6,61 +6,61 @@
    "priced": 2989,
    "sets": 27,
    "source": "lorcast",
-   "updated": "2026-12-28T18:07:28Z"
+   "updated": "2026-12-29T15:57:57Z"
   },
   "mirror": {
    "assets": {
     "en-extras.json": 1039,
     "jp-index.json": 14083,
-    "jp-prices.json": 18854,
+    "jp-prices.json": 18850,
     "op-jp-index.json": 52,
     "op-jp-prices.json": 3236,
-    "op-prices.json": 5489,
-    "riftbound-prices.json": 1854
+    "op-prices.json": 5490,
+    "riftbound-prices.json": 1857
    },
    "source": "rarebox-ci",
-   "updated": "2026-12-28T18:07:52Z"
+   "updated": "2026-12-29T15:58:25Z"
   },
   "mtg": {
    "cards": 111154,
-   "priced": 101507,
+   "priced": 101472,
    "sets": 1008,
    "source": "scryfall-bulk",
-   "updated": "2026-12-28T18:07:16Z"
+   "updated": "2026-12-29T15:57:49Z"
   },
   "one-piece": {
    "cards": 3909,
    "priced": 2562,
    "sets": 24,
    "source": "optcgapi",
-   "updated": "2026-12-28T18:07:35Z"
+   "updated": "2026-12-29T15:58:08Z"
   },
   "pokemon-catalog": {
    "cards": 21846,
    "extras": 1070,
    "sets": 188,
    "source": "pokemon-tcg-data+tcgcsv",
-   "updated": "2026-12-28T18:04:12Z"
+   "updated": "2026-12-29T15:55:12Z"
   },
   "pokemon-ja-catalog": {
    "cards": 16477,
    "secrets_appended": 3116,
    "sets": 161,
    "source": "tcgdex+tcgcsv85",
-   "updated": "2026-12-28T18:07:09Z"
+   "updated": "2026-12-29T15:57:40Z"
   },
   "riftbound-catalog": {
    "cards": 1451,
    "sets": 8,
    "source": "riftcodex",
-   "updated": "2026-12-28T18:07:49Z"
+   "updated": "2026-12-29T15:58:22Z"
   },
   "yugioh": {
    "cards": 44970,
    "priced": 12244,
    "sets": 1033,
    "source": "ygoprodeck",
-   "updated": "2026-12-28T18:07:17Z"
+   "updated": "2026-12-29T15:57:50Z"
   }
  }
 }
